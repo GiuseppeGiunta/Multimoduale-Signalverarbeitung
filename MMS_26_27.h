@@ -35,7 +35,7 @@ MMSignal *signal_create_sine_curve(int iNumSamples, int iNumSamplesPerPeriod);
 
 void signal_write_file(MMSignal *pmmsIn, char* pcFilename);
 
-double *read_double_array(char* pcFilenam, int piNumValues);
+double *read_double_array(char* pcFilename, int piNumValues);
 MMSignal *signal_create_from_file(char* pcFilename);
 
 #endif
