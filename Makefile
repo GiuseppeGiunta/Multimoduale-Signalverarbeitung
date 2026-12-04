@@ -8,7 +8,7 @@ OBJ = $(SRC:.c=.o)
 main: $(OBJ)
 	$(CC) $(CFLAGS) $^ -o $@ $(LDLIBS)
 
-%.o: %.c functions.h
+%.o: %.c MMS_26_27.h
 	$(CC) $(CFLAGS) -c $< -o $@
 
 clean:

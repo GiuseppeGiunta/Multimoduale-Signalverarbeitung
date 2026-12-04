@@ -1,6 +1,6 @@
 #include <stdio.h>
 #include <stdlib.h>
-#include "functions.h"
+#include "MMS_26_27.h"
 
 //error codes
 const int VALUE_ERROR = 1;
